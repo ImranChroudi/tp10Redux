@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+
+:root {
+  /* 🎨 Brand colors */
+  --color-primary: #03d084;   /* indigo */
+  --color-secondary: #022545; /* cyan */
+  --color-accent: #f59e0b;    /* amber */
+
+  /* 🌗 UI colors */
+  --color-bg: #f8f8f8;
+  --color-bg-muted: #f8f8f8;
+  --color-text: #213547;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+}
+
+a {
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  font-weight: 600;
+  outline: none;
+}
+input{
+  outline: none;
+}
+
+
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+
